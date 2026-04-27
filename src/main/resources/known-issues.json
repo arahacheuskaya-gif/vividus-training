@@ -1,2 +1,14 @@
 {
+    "BUG-001": {
+        "type": "Internal",
+        "assertionPattern": "Page has correct relative URL.*",
+        "storyPattern": "Task_5.*",
+        "scenarioPattern": "login and see the inventory"
+    },
+    "BUG-002": {
+        "type": "Internal",
+        "assertionPattern": ".*number of elements is a value equal to.*",
+        "storyPattern": "Task_5.*",
+        "scenarioPattern": "login and see the inventory"
+    }
 }
