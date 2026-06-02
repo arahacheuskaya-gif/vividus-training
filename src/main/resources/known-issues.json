@@ -10,5 +10,11 @@
         "assertionPattern": ".*number of elements is a value equal to.*",
         "storyPattern": "Task_5.*",
         "scenarioPattern": "login and see the inventory"
+    },
+    "BUG-003": {
+        "type": "Internal",
+        "assertionPattern": ".*Checking if.*",
+        "storyPattern": "Task_8.*",
+        "scenarioPattern": "validate order summary and complete order"
     }
 }
